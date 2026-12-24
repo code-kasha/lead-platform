@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1 (2026-12-24)
+
+Security updates. If you run 1.0.0, update to this version. No features or behaviour changed. This is the final release: the project stays complete and is not actively maintained.
+
+- **Backend:** Django 6.1.4, Django REST framework 3.18.3, PyJWT 2.15.1 and sqlparse 0.6.1, which fix publicly known vulnerabilities, including an SQL injection in Django (CVE-2026-132092). Pillow is removed, because nothing used it.
+- **Web app:** axios 1.23.0, React Router 7.18.5 and other updated packages, also for security fixes.
+- **Build tools** are updated. `js-yaml` and `minimatch` still have known problems; only development tools use them, and those tools don't accept the fixed versions yet.
+
+Release assets: `schema.yml` (the OpenAPI schema) and `SHA256SUMS`. Container image: `ghcr.io/code-kasha/lead-platform:v1.0.1` (also `latest`).
+
 ## 1.0.0 (2026-09-26)
 
 The first and final planned release. lead-platform is complete as of this version and not actively maintained; fork it freely.

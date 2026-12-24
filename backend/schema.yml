@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: Lead Management API
-  version: 1.0.0
+  version: 1.0.1
   description: REST API for managing leads, assignments, notes, activities and authentication.
 paths:
   /api/auth/login/:

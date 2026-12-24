@@ -5,7 +5,7 @@
 SPECTACULAR_SETTINGS = {
     "TITLE": "Lead Management API",
     "DESCRIPTION": ("REST API for managing leads, assignments, notes, activities " "and authentication."),
-    "VERSION": "1.0.0",
+    "VERSION": "1.0.1",
     "SERVE_INCLUDE_SCHEMA": False,
     "COMPONENT_SPLIT_REQUEST": True,
     "SORT_OPERATIONS": True,
