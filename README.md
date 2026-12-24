@@ -10,7 +10,7 @@ A lead management platform: a Django REST Framework API that captures, assigns a
 [![React 19](https://img.shields.io/badge/react-19-61dafb.svg)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/typescript-6.0-3178c6.svg)](https://www.typescriptlang.org/)
 
-[Live demo](https://lead-platform-c3mw.onrender.com/) (until 26 December 2026) · [Download v1.0.0](https://github.com/code-kasha/lead-platform/releases/latest) · [API reference](docs/api.md) · [Swagger UI](https://lead-platform-c3mw.onrender.com/api/docs/) · [Deploy it yourself](docs/DEPLOY.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
+[Live demo](https://lead-platform-c3mw.onrender.com/) (until 26 December 2026) · [Download v1.0.1](https://github.com/code-kasha/lead-platform/releases/latest) · [API reference](docs/api.md) · [Swagger UI](https://lead-platform-c3mw.onrender.com/api/docs/) · [Deploy it yourself](docs/DEPLOY.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
 
 <img src="screenshots/leads.png" width="1280" alt="The lead list: 20 of 26 leads with name, company, email and a coloured status badge (Lost, Won, Proposal, Qualified, Contacted), and Previous and Next buttons under the table.">
 
@@ -57,7 +57,7 @@ docker run -d --rm --name lead-demo -p 127.0.0.1:8000:8000 \
   -e SECURE_SSL_REDIRECT=False \
   -e DJANGO_SUPERUSER_EMAIL=admin@example.com \
   -e DJANGO_SUPERUSER_PASSWORD=admin-demo-password \
-  ghcr.io/code-kasha/lead-platform:v1.0.0
+  ghcr.io/code-kasha/lead-platform:v1.0.1
 ```
 
 Then open [localhost:8000](http://localhost:8000/). Run `docker stop lead-demo` when finished.

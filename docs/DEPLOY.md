@@ -79,7 +79,7 @@ card is on file, so there is nothing else to cancel.
 
 ## Running the published image
 
-Every release is published as `ghcr.io/code-kasha/lead-platform`, for amd64 and arm64. Tags are `v1.0.0` and `latest`. The image needs a Postgres database and a few settings (see [Environment variables](#environment-variables)):
+Every release is published as `ghcr.io/code-kasha/lead-platform`, for amd64 and arm64. Tags are the version, such as `v1.0.1`, and `latest`. The image needs a Postgres database and a few settings (see [Environment variables](#environment-variables)):
 
 ```bash
 docker run -d --name lead-platform -p 8000:8000 \
@@ -90,7 +90,7 @@ docker run -d --name lead-platform -p 8000:8000 \
   -e CSRF_TRUSTED_ORIGINS=https://leads.example.com \
   -e DJANGO_SUPERUSER_EMAIL=you@example.com \
   -e DJANGO_SUPERUSER_PASSWORD='a-long-password' \
-  ghcr.io/code-kasha/lead-platform:v1.0.0
+  ghcr.io/code-kasha/lead-platform:v1.0.1
 ```
 
 Put it behind a reverse proxy that terminates TLS, such as Caddy or nginx, or a platform that does it for you. On start the container applies migrations and creates the admin account if it doesn't exist.
